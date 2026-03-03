@@ -1,0 +1,37 @@
+name: pub-framework
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - gdal
+  - fiona
+  - geopandas
+  - rasterio
+  - pyproj
+  - shapely
+  - xarray
+  - rioxarray
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - scikit-optimize
+  - matplotlib-base
+  - folium
+  - contextily
+  - mapclassify
+  - geopy
+  - rtree
+  - netcdf4
+  - hdf5
+  - ipython
+  - ipykernel
+  - ipywidgets
+  - jupyter_client
+  - tqdm
+  - pyyaml
+  - requests
+  - pip:
+    - pulearn
